@@ -1,0 +1,10 @@
+name: ara4962
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Design Stationery Chronicler — design stationery chronicler with timeline, milestones, notes and retrospective (ARA 4962, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4962:
+    main: src/main.cr
